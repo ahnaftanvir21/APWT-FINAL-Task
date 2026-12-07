@@ -1,3 +1,4 @@
+import './App.css'
 interface dashboardHeaderProp{
     title:string,
     tagline:string,

@@ -17,7 +17,7 @@ export type Student={
 const stu1: Student = {
     name: "Ayesha Rahman",
     id: "23-51234-1",
-    avatar: "https://i.pravatar.cc/150?img=47",
+    avatar: "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png",
     cgpa: 3.85,
     major: "Computer Science",
     credits: 92,
@@ -31,7 +31,7 @@ const stu1: Student = {
 const stu2: Student = {
     name: "Tanvir Hasan",
     id: "23-51235-2",
-    avatar: "https://i.pravatar.cc/150?img=12",
+    avatar: "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png",
     cgpa: 3.42,
     major: "Software Engineering",
     credits: 78,
@@ -44,7 +44,7 @@ const stu2: Student = {
 const stu3: Student = {
     name: "Nusrat Jahan",
     id: "23-51236-3",
-    avatar: "https://i.pravatar.cc/150?img=45",
+    avatar: "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png",
     cgpa: 3.67,
     major: "Data Science",
     credits: 85,
@@ -57,7 +57,7 @@ const stu3: Student = {
 const stu4: Student = {
     name: "Rafi Ahmed",
     id: "23-51237-1",
-    avatar: "https://i.pravatar.cc/150?img=15",
+    avatar: "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png",
     cgpa: 3.12,
     major: "Information Systems",
     credits: 64,

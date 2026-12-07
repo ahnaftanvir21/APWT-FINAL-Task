@@ -8,6 +8,7 @@ interface studentCardProp{
 export default function StudentCard({student}:studentCardProp){
     return (
         <div className="StudentCard">
+            <img className="Avatar" src={student.avatar} alt="student.name" />
             <h3 className="StudentName">{student.name}</h3>
             <p className="StudentInfo">ID: {student.id}</p>
             <p className="StudentInfo">{student.major}</p>
