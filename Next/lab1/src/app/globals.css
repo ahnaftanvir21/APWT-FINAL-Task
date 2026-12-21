@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #8d044f;
+  --border: #ddd;
+  --text-sm: 14px;
+  --text-lg: 20px;
+  --space: 16px;
+}
