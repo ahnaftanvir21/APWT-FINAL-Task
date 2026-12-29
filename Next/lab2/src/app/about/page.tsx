@@ -3,8 +3,8 @@ export default function About() {
     <div>
       <h1>About</h1>
       <p>A product inventory dashboard</p>
-      <p>Name: Your Name</p>
-      <p>ID: Your ID</p>
+      <p>Name: Ahnaf Tanvir Tasin</p>
+      <p>ID: 23-53330-3</p>
     </div>
   );
 }
